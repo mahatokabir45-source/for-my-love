@@ -1,0 +1,705 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For The One I Love ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 0%,
+        #4a0b27 0%,
+        #210513 35%,
+        #0b0207 75%);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ---------------- PARTICLES ---------------- */
+
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    color: rgba(255, 130, 170, 0.55);
+    animation: rise linear infinite;
+}
+
+@keyframes rise {
+    from {
+        transform: translateY(110vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-15vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ---------------- MAIN ---------------- */
+
+main {
+    position: relative;
+    z-index: 2;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.intro {
+    font-size: 12px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #e89ab4;
+    opacity: 0;
+    animation: fadeUp 1.5s forwards;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 14vw, 150px);
+    line-height: 0.85;
+    margin: 25px 0;
+    background: linear-gradient(
+        90deg,
+        #fff,
+        #ff9fbd,
+        #fff,
+        #ff6f9e
+    );
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation:
+        fadeUp 1.5s forwards 0.3s,
+        shine 5s infinite linear;
+    opacity: 0;
+}
+
+@keyframes shine {
+    0% { background-position: 0%; }
+    100% { background-position: 300%; }
+}
+
+.hero-subtitle {
+    max-width: 550px;
+    margin: auto;
+    color: #d9c4cc;
+    line-height: 1.9;
+    font-size: 16px;
+    opacity: 0;
+    animation: fadeUp 1.5s forwards 0.7s;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------------- HEART ---------------- */
+
+.big-heart {
+    width: 110px;
+    height: 110px;
+    margin: 45px auto 30px;
+    position: relative;
+    transform: rotate(-45deg);
+    background: linear-gradient(135deg, #ff4f87, #b90045);
+    border-radius: 20px;
+    box-shadow:
+        0 0 35px rgba(255, 60, 120, .6),
+        0 0 90px rgba(255, 60, 120, .25);
+    animation: heartbeat 1.8s infinite;
+}
+
+.big-heart::before,
+.big-heart::after {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    background: inherit;
+    border-radius: 50%;
+}
+
+.big-heart::before {
+    top: -55px;
+    left: 0;
+}
+
+.big-heart::after {
+    left: 55px;
+    top: 0;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: rotate(-45deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(-45deg) scale(1.12);
+    }
+}
+
+/* ---------------- BUTTON ---------------- */
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 35px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    background: rgba(255,255,255,.07);
+    backdrop-filter: blur(15px);
+    transition: .4s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ff4f87;
+    box-shadow: 0 0 35px rgba(255,79,135,.5);
+    transform: translateY(-3px);
+}
+
+/* ---------------- LETTER SECTION ---------------- */
+
+.section {
+    max-width: 900px;
+    margin: auto;
+    padding: 100px 25px;
+}
+
+.glass {
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 35px;
+    padding: clamp(30px, 7vw, 70px);
+    backdrop-filter: blur(20px);
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.4);
+}
+
+.section-label {
+    color: #ff8fac;
+    letter-spacing: 4px;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 7vw, 70px);
+    margin-bottom: 30px;
+}
+
+.letter {
+    color: #eadde2;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+.letter p {
+    margin-bottom: 28px;
+}
+
+.highlight {
+    margin: 40px 0;
+    padding: 30px;
+    border-top: 1px solid rgba(255,120,160,.3);
+    border-bottom: 1px solid rgba(255,120,160,.3);
+    text-align: center;
+    color: #ffb2c8;
+    font-size: 25px;
+    font-style: italic;
+}
+
+/* ---------------- PROMISES ---------------- */
+
+.promises {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.promise {
+    padding: 25px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+    transition: .4s;
+}
+
+.promise:hover {
+    transform: translateY(-7px);
+    border-color: rgba(255,130,170,.4);
+}
+
+.promise-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.promise h3 {
+    margin-bottom: 8px;
+}
+
+.promise p {
+    color: #bfaeb5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ---------------- FINAL ---------------- */
+
+.final {
+    text-align: center;
+    padding: 120px 25px 150px;
+}
+
+.final h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 8vw, 80px);
+}
+
+.final p {
+    max-width: 600px;
+    margin: 25px auto;
+    color: #cdbbc2;
+    line-height: 2;
+}
+
+.signature {
+    margin-top: 50px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    color: #ff9ab7;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width: 650px) {
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .promises {
+        grid-template-columns: 1fr;
+    }
+
+    .letter {
+        font-size: 20px;
+    }
+
+    .glass {
+        border-radius: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="intro">
+A letter I needed to write
+</div>
+
+<h1>
+I'm Sorry
+</h1>
+
+<div class="big-heart"></div>
+
+<p class="hero-subtitle">
+I don't know whether these words can change what happened,
+but I know I need to tell you what has been sitting inside
+my heart.
+</p>
+
+<a href="#letter" class="btn">
+Read My Heart ↓
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= LETTER ================= -->
+
+<section id="letter" class="section">
+
+<div class="glass">
+
+<div class="section-label">
+From my heart
+</div>
+
+<h2>
+To the girl I still love...
+</h2>
+
+<div class="letter">
+
+<p>
+My love,
+</p>
+
+<p>
+I have rewritten this message in my head so many times,
+because every version somehow feels too small compared to
+what I actually want to say.
+</p>
+
+<p>
+But today I don't want to hide behind perfect words.
+I just want to be honest with you.
+Completely honest.
+</p>
+
+<p>
+I'm sorry.
+</p>
+
+<p>
+I'm sorry for hurting you.
+I'm sorry for the things I did that made you question
+my love, my intentions, or the place you have in my life.
+And I'm sorry for making the person I love feel pain
+because of my mistakes.
+</p>
+
+<div class="highlight">
+"I cannot change the past,
+but I can change the person I become after it."
+</div>
+
+<p>
+I know that saying sorry doesn't automatically repair
+everything. I know trust doesn't come back because
+someone writes a beautiful paragraph.
+</p>
+
+<p>
+That's why I'm not asking you to forget.
+I'm not asking you to pretend nothing happened.
+And I'm definitely not asking you to forgive me before
+you're ready.
+</p>
+
+<p>
+I just want you to know something very honestly:
+I still love you.
+</p>
+
+<p>
+I haven't stopped caring about you.
+I haven't stopped thinking about you.
+And I haven't stopped seeing the future I once imagined
+with you.
+</p>
+
+<p>
+There are little moments when I still instinctively want
+to tell you something, send you something, hear your voice,
+or simply ask how your day was.
+</p>
+
+<p>
+And then I remember that I hurt you.
+That realization is painful.
+But I know my pain doesn't give me the right to demand
+your forgiveness.
+</p>
+
+<p>
+You deserve to choose what makes your heart peaceful.
+Even if that choice isn't the one I desperately hope for.
+</p>
+
+<p>
+But if there is even a small part of you that still
+believes in us, I want you to know that I would rather
+earn your trust slowly than receive your forgiveness
+without changing anything.
+</p>
+
+</div>
+
+
+<!-- ================= PROMISES ================= -->
+
+<div class="section-label" style="margin-top:60px;">
+What I want to change
+</div>
+
+<div class="promises">
+
+<div class="promise">
+<div class="promise-icon">🤍</div>
+
+<h3>I'll listen</h3>
+
+<p>
+Not just listen to reply.
+I'll listen to understand what you're feeling.
+</p>
+</div>
+
+
+<div class="promise">
+<div class="promise-icon">🌱</div>
+
+<h3>I'll grow</h3>
+
+<p>
+I want my actions to show you that I learned
+from my mistakes.
+</p>
+</div>
+
+
+<div class="promise">
+<div class="promise-icon">🫶</div>
+
+<h3>I'll respect you</h3>
+
+<p>
+Your feelings, your boundaries, your decisions
+and your need for time.
+</p>
+</div>
+
+
+<div class="promise">
+<div class="promise-icon">❤️</div>
+
+<h3>I'll value us</h3>
+
+<p>
+If we get another chance, I won't treat that
+chance like something guaranteed.
+</p>
+</div>
+
+</div>
+
+
+<div class="letter" style="margin-top:50px;">
+
+<p>
+I don't want you back because you're afraid of losing me.
+I want you back because, someday, you genuinely feel that
+being with me can be peaceful, safe and beautiful again.
+</p>
+
+<p>
+And if you need time, I'll understand.
+If you're still angry, I'll understand.
+If you don't know what you want yet, I'll understand.
+</p>
+
+<p>
+Because loving someone also means respecting their freedom
+to choose.
+</p>
+
+<p>
+So I'm not going to say,
+"Please come back because I can't live without you."
+I'm going to say something more honest:
+</p>
+
+<div class="highlight">
+"I want you in my life,
+but I want you to choose me freely."
+</div>
+
+<p>
+If someday you look back at us and feel that there is
+still something worth saving, I will be here — ready to
+do the work, ready to communicate, and ready to love you
+better than I did before.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FINAL ================= -->
+
+<section class="final">
+
+<div class="big-heart"></div>
+
+<h2>
+If your heart ever feels ready...
+</h2>
+
+<p>
+You don't have to answer this message immediately.
+You don't have to make a decision today.
+Take whatever time you need.
+</p>
+
+<p>
+I only wanted you to know that my apology is real,
+my feelings are real, and the place you have in my heart
+is still real.
+</p>
+
+<p>
+Whatever happens, I'll always be grateful for the love,
+memories, laughter and moments we shared.
+</p>
+
+<div class="signature">
+With all my heart,<br>
+The one who is truly sorry ❤️
+</div>
+
+</section>
+
+</main>
+
+
+<script>
+
+/* ================= PARTICLES ================= */
+
+const container = document.getElementById("particles");
+
+const symbols = ["♥", "♡", "✦", "·"];
+
+for(let i = 0; i < 45; i++){
+
+    const particle = document.createElement("div");
+
+    particle.classList.add("particle");
+
+    particle.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    particle.style.left =
+        Math.random() * 100 + "%";
+
+    particle.style.fontSize =
+        (8 + Math.random() * 20) + "px";
+
+    particle.style.animationDuration =
+        (6 + Math.random() * 10) + "s";
+
+    particle.style.animationDelay =
+        Math.random() * 8 + "s";
+
+    container.appendChild(particle);
+}
+
+
+/* ================= SCROLL REVEAL ================= */
+
+const observer =
+    new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if(entry.isIntersecting){
+
+                entry.target.style.opacity = "1";
+                entry.target.style.transform =
+                    "translateY(0)";
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+
+document.querySelectorAll(".glass, .promise").forEach(el => {
+
+    el.style.opacity = "0";
+    el.style.transform = "translateY(40px)";
+    el.style.transition =
+        "opacity 1s ease, transform 1s ease";
+
+    observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
+```
